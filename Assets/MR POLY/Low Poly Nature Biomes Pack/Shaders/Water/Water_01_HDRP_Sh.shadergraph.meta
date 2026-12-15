@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: e78d00863937284418b6992181c22159
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 385916
+  packageName: Low Poly Nature Biomes Pack
+  packageVersion: 1.0
+  assetPath: Assets/MR POLY/Low Poly Nature Biomes Pack/Shaders/Water/Water_01_HDRP_Sh.shadergraph
+  uploadId: 931322
