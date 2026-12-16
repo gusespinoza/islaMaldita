@@ -260,6 +260,11 @@ Tipos compatibles: hacha, machete y martillo.
 
 La herramienta afecta el rendimiento de recoleccion o construccion.
 
+Las variantes `Lolo_Isla`, `Juan_Isla` y `Pepe_Isla` de `Assets/_Prefabs/`
+incluyen los visuales en la mano y comparten el controller propio
+`Character_Movement_Isla.controller`. Para utilizarlas deben seleccionarse en
+la configuracion de avatares del menu o del spawner.
+
 #### `Assets/_scripts/Player/ToolPickup.cs`
 
 Interactuable que permite recoger una herramienta.
@@ -303,7 +308,8 @@ Clases serializables:
 
 Responsabilidades:
 - Recibir recursos del jugador.
-- Multiplicar el aporte si usa martillo.
+- Con martillo, aportar hasta dos unidades de progreso por material consumido,
+  sin superar el requisito de la etapa.
 - Avanzar etapas al completar requisitos.
 - Revelar partes visuales segun `CurrentStageIndex`.
 - Mostrar montones de materiales.

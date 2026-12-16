@@ -1773,9 +1773,9 @@ Animator:
   m_GameObject: {fileID: 4340866254677327167}
   m_Enabled: 1
   m_Avatar: {fileID: 9000000, guid: 6114640f2b09430f94382e9f9b4d35d8, type: 3}
-  m_Controller: {fileID: 9100000, guid: 3f9995eb84f84691b9c0e8d1859be3d0, type: 2}
+  m_Controller: {fileID: 9100000, guid: 119e509880649424e99be1483d3b0ba1, type: 2}
   m_CullingMode: 1
-  m_UpdateMode: 0
+  m_UpdateMode: 1
   m_ApplyRootMotion: 0
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
@@ -1917,24 +1917,6 @@ MonoBehaviour:
   SyncParent: 0
   _autoAOIOverride: 1
   DisableSharedModeInterpolation: 0
---- !u!114 &7126439218457163021
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4340866254677327167}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 506319458, guid: e725a070cec140c4caffb81624c8c787, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Fusion.Runtime.dll::Fusion.NetworkMecanimAnimator
-  Animator: {fileID: 2598815607441253630}
-  ApplyTiming: 2
-  SyncSettings: 79
-  StateHashes: 00000000a1f7ab0d38ce43b6abe200f91e787e1adb3f081202fc609b702be212c32964edf1172c3228d444bb3cb1097aa588e1c1
-  TriggerHashes: 000000002c162201f3afdf7b
-  TotalWords: 4
 --- !u!114 &4843592645271129272
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1957,6 +1939,7 @@ MonoBehaviour:
   lowJumpGravityMultiplier: 2.8
   coyoteTime: 0.12
   jumpBufferTime: 0.12
+  _airControlFactor: 0.4
   _groundCheckDistance: 0.3
   _maxWalkableSlopeAngle: 50
   _groundLayers:
@@ -2081,6 +2064,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FoliageDisturbanceBroadcaster
   _movementThreshold: 0.0001
+--- !u!114 &7126439218457163021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4340866254677327167}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 506319458, guid: e725a070cec140c4caffb81624c8c787, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Fusion.Runtime.dll::Fusion.NetworkMecanimAnimator
+  Animator: {fileID: 2598815607441253630}
+  ApplyTiming: 2
+  SyncSettings: 79
+  StateHashes: 00000000a1f7ab0d38ce43b6abe200f91e787e1adb3f081202fc609b702be212c32964edf1172c3228d444bb3cb1097aa588e1c1
+  TriggerHashes: 000000002c162201f3afdf7b
+  TotalWords: 4
 --- !u!1 &4522997860735141302
 GameObject:
   m_ObjectHideFlags: 0

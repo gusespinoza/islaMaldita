@@ -15,11 +15,11 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
   m_Fog: 1
-  m_FogColor: {r: 0.72156864, g: 0.83137256, b: 0.9098039, a: 1}
+  m_FogColor: {r: 0.52, g: 0.62, b: 0.64, a: 1}
   m_FogMode: 1
   m_FogDensity: 0.01
-  m_LinearFogStart: 20
-  m_LinearFogEnd: 70
+  m_LinearFogStart: 25
+  m_LinearFogEnd: 95
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
@@ -15453,8 +15453,8 @@ ParticleSystem:
     startLifetime:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 18
-      minScalar: 12
+      scalar: 12
+      minScalar: 8
       maxCurve:
         serializedVersion: 2
         m_Curve:
@@ -15558,7 +15558,7 @@ ParticleSystem:
         m_RotationOrder: 4
     startColor:
       serializedVersion: 2
-      minMaxState: 2
+      minMaxState: 0
       minColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
       maxColor: {r: 1, g: 1, b: 1, a: 1}
       maxGradient:
@@ -15624,8 +15624,8 @@ ParticleSystem:
     startSize:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 30
-      minScalar: 10
+      scalar: 28
+      minScalar: 16
       maxCurve:
         serializedVersion: 2
         m_Curve:
@@ -15782,7 +15782,7 @@ ParticleSystem:
         m_RotationOrder: 4
     startRotationX:
       serializedVersion: 2
-      minMaxState: 0
+      minMaxState: 3
       scalar: 0
       minScalar: 0
       maxCurve:
@@ -15835,7 +15835,7 @@ ParticleSystem:
         m_RotationOrder: 4
     startRotationY:
       serializedVersion: 2
-      minMaxState: 0
+      minMaxState: 3
       scalar: 0
       minScalar: 0
       maxCurve:
@@ -15888,8 +15888,8 @@ ParticleSystem:
         m_RotationOrder: 4
     startRotation:
       serializedVersion: 2
-      minMaxState: 0
-      scalar: 0
+      minMaxState: 3
+      scalar: 6.2831855
       minScalar: 0
       maxCurve:
         serializedVersion: 2
@@ -16207,7 +16207,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 120
+      scalar: 24
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -16317,37 +16317,46 @@ ParticleSystem:
     curve:
       serializedVersion: 2
       minMaxState: 1
-      scalar: 0.6129702
+      scalar: 1
       minScalar: 1
       maxCurve:
         serializedVersion: 2
         m_Curve:
         - serializedVersion: 3
           time: 0
-          value: 0.4
-          inSlope: 0
-          outSlope: 0
+          value: 0.45
+          inSlope: 1.6000001
+          outSlope: 1.6000001
           tangentMode: 0
           weightedMode: 0
           inWeight: 0
-          outWeight: 0
+          outWeight: 0.33333334
         - serializedVersion: 3
-          time: 0.5
-          value: 0.7
-          inSlope: 0.03515315
-          outSlope: 0.03515315
+          time: 0.25
+          value: 0.85
+          inSlope: 1.1333333
+          outSlope: 1.1333333
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.7
+          value: 1.15
+          inSlope: 0.58333325
+          outSlope: 0.58333325
           tangentMode: 0
           weightedMode: 0
           inWeight: 0.33333334
           outWeight: 0.33333334
         - serializedVersion: 3
           time: 1
-          value: 1
-          inSlope: 2
-          outSlope: 2
+          value: 1.3
+          inSlope: 0.4999999
+          outSlope: 0.4999999
           tangentMode: 0
           weightedMode: 0
-          inWeight: 0
+          inWeight: 0.33333334
           outWeight: 0
         m_PreInfinity: 2
         m_PostInfinity: 2
@@ -16654,33 +16663,33 @@ ParticleSystem:
       maxColor: {r: 1, g: 1, b: 1, a: 1}
       maxGradient:
         serializedVersion: 2
-        key0: {r: 1, g: 1, b: 1, a: 0.98039216}
-        key1: {r: 0.3, g: 0.3, b: 0.3, a: 0.80353713}
-        key2: {r: 0.3, g: 0.3, b: 0.3, a: 0.38207403}
-        key3: {r: 0.3, g: 0.3, b: 0.3, a: 0}
+        key0: {r: 0.35, g: 0.35, b: 0.35, a: 0}
+        key1: {r: 0.48, g: 0.48, b: 0.48, a: 0.55}
+        key2: {r: 0.62, g: 0.62, b: 0.62, a: 0.42}
+        key3: {r: 0, g: 0, b: 0, a: 0}
         key4: {r: 0, g: 0, b: 0, a: 0}
         key5: {r: 0, g: 0, b: 0, a: 0}
         key6: {r: 0, g: 0, b: 0, a: 0}
         key7: {r: 0, g: 0, b: 0, a: 0}
         ctime0: 0
-        ctime1: 65535
+        ctime1: 29491
         ctime2: 65535
-        ctime3: 65535
+        ctime3: 0
         ctime4: 0
         ctime5: 0
         ctime6: 0
         ctime7: 0
         atime0: 0
-        atime1: 13107
-        atime2: 45875
+        atime1: 7864
+        atime2: 38010
         atime3: 65535
-        atime4: 65535
+        atime4: 0
         atime5: 0
         atime6: 0
         atime7: 0
         m_Mode: 0
-        m_ColorSpace: 0
-        m_NumColorKeys: 2
+        m_ColorSpace: -1
+        m_NumColorKeys: 3
         m_NumAlphaKeys: 4
       minGradient:
         serializedVersion: 2
@@ -18040,11 +18049,11 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
   NoiseModule:
-    enabled: 0
+    enabled: 1
     strength:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 0.25
+      scalar: 0.8
       minScalar: 1
       maxCurve:
         serializedVersion: 2
@@ -18201,7 +18210,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     separateAxes: 0
-    frequency: 0.1
+    frequency: 0.15
     damping: 1
     octaves: 2
     octaveMultiplier: 0.5
@@ -18210,7 +18219,7 @@ ParticleSystem:
     scrollSpeed:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 0.1
+      scalar: 0.2
       minScalar: 0
       maxCurve:
         serializedVersion: 2
@@ -22478,7 +22487,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &266875008
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28011,6 +28020,55 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2272815584587555824, guid: e337faf555a25a64a9e81c0af426026e, type: 3}
   m_PrefabInstance: {fileID: 383712606}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &385987933
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 385987935}
+  - component: {fileID: 385987934}
+  m_Layer: 0
+  m_Name: Niebla Isla
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &385987934
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 385987933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e8bda1ad8ebe0e4a98a5d43132b7bca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FogController
+  fogEnabled: 1
+  fogColor: {r: 0.52, g: 0.62, b: 0.64, a: 1}
+  fogMode: 1
+  fogStart: 25
+  fogEnd: 95
+--- !u!4 &385987935
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 385987933}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!64 &389448362
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -34260,12 +34318,12 @@ MonoBehaviour:
   _testIntensity: 0.683
   _useTestIntensity: 1
   _smokeParticles: {fileID: 220596209}
-  _minEmissionRate: 25
-  _maxEmissionRate: 100
-  _minSmokeSizeMin: 25
-  _minSmokeSizeMax: 35
-  _maxSmokeSizeMin: 15
-  _maxSmokeSizeMax: 25
+  _minEmissionRate: 12
+  _maxEmissionRate: 36
+  _minSmokeSizeMin: 16
+  _minSmokeSizeMax: 24
+  _maxSmokeSizeMin: 22
+  _maxSmokeSizeMax: 32
   _minSmokeSpeed: 1
   _maxSmokeSpeed: 2
   _lavaSpitParticles: {fileID: 51096522}
@@ -36639,6 +36697,15 @@ MonoBehaviour:
   _distance: 10
   _smoothSpeed: 5
   _mouseSensitivity: 3
+  _collisionRadius: 0.3
+  _collisionMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  _lookHeight: 1.5
+  _baseFov: 60
+  _sprintFov: 65
+  _fovSmoothSpeed: 5
+  _landShakeDuration: 0.15
   _volcano: {fileID: 0}
   _maxAmbientAngle: 0.8
   _ambientFrequency: 1.5
@@ -66714,7 +66781,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3442028674121092194, guid: d2602b36533e74a499711eaf1fe62aca, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 112
+      value: 139.75
       objectReference: {fileID: 0}
     - target: {fileID: 3442028674121092194, guid: d2602b36533e74a499711eaf1fe62aca, type: 3}
       propertyPath: m_LocalPosition.y
@@ -66722,7 +66789,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3442028674121092194, guid: d2602b36533e74a499711eaf1fe62aca, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 55.5
+      value: 53.12
       objectReference: {fileID: 0}
     - target: {fileID: 3442028674121092194, guid: d2602b36533e74a499711eaf1fe62aca, type: 3}
       propertyPath: m_LocalRotation.w
@@ -107009,7 +107076,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: fa8124a1e6a79bf41a8806f1400581c7, type: 2}
+  - {fileID: 2100000, guid: e6531ba71d0eaff4e9bdf4e7ad808113, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -132195,3 +132262,4 @@ SceneRoots:
   - {fileID: 300553909}
   - {fileID: 1936801339}
   - {fileID: 1853233214}
+  - {fileID: 385987935}

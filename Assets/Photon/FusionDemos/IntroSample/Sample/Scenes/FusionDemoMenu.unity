@@ -496,27 +496,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 536639310518699610, guid: 86b288cc771df29419058b735f4648c6, type: 3}
       propertyPath: '_availableHostModeAvatars.Array.data[0].RawGuidValue.Array.data[0]'
-      value: 6116959219299492698
+      value: 3761774381142570151
       objectReference: {fileID: 0}
     - target: {fileID: 536639310518699610, guid: 86b288cc771df29419058b735f4648c6, type: 3}
       propertyPath: '_availableHostModeAvatars.Array.data[0].RawGuidValue.Array.data[1]'
-      value: 8284454605024472779
+      value: -3413103019386038456
       objectReference: {fileID: 0}
     - target: {fileID: 536639310518699610, guid: 86b288cc771df29419058b735f4648c6, type: 3}
       propertyPath: '_availableHostModeAvatars.Array.data[1].RawGuidValue.Array.data[0]'
-      value: 4932063461241303008
+      value: 7208191639275222516
       objectReference: {fileID: 0}
     - target: {fileID: 536639310518699610, guid: 86b288cc771df29419058b735f4648c6, type: 3}
       propertyPath: '_availableHostModeAvatars.Array.data[1].RawGuidValue.Array.data[1]'
-      value: -2975877651351715912
+      value: -647074088233765398
       objectReference: {fileID: 0}
     - target: {fileID: 536639310518699610, guid: 86b288cc771df29419058b735f4648c6, type: 3}
       propertyPath: '_availableHostModeAvatars.Array.data[2].RawGuidValue.Array.data[0]'
-      value: 8371073288767295857
+      value: -7730744013381248552
       objectReference: {fileID: 0}
     - target: {fileID: 536639310518699610, guid: 86b288cc771df29419058b735f4648c6, type: 3}
       propertyPath: '_availableHostModeAvatars.Array.data[2].RawGuidValue.Array.data[1]'
-      value: -7214122929172688165
+      value: 2015202656780081752
       objectReference: {fileID: 0}
     - target: {fileID: 550636658883234294, guid: 86b288cc771df29419058b735f4648c6, type: 3}
       propertyPath: m_SizeDelta.x
@@ -600,6 +600,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1837837925727072911, guid: 86b288cc771df29419058b735f4648c6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1843834963292318948, guid: 86b288cc771df29419058b735f4648c6, type: 3}
+      propertyPath: m_IgnoreParentGroups
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2112660282110687207, guid: 86b288cc771df29419058b735f4648c6, type: 3}

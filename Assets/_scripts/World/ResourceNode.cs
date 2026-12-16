@@ -54,13 +54,14 @@ namespace FusionDemo
 
         public void Interact(NetworkRunner runner, PlayerRef playerInteracting)
         {
-            if (_isDepleted) return;
+            if (!Object.HasStateAuthority || _isDepleted) return;
 
             var playerObj = runner.GetPlayerObject(playerInteracting);
+            if (playerObj == null || !playerObj.TryGetBehaviour<PlayerInventory>(out var inventory)) return;
             int amount = _amountPerHit;
             bool hasBonus = false;
 
-            if (playerObj != null && playerObj.TryGetBehaviour<PlayerTool>(out var tool))
+            if (playerObj.TryGetBehaviour<PlayerTool>(out var tool))
             {
                 hasBonus = (_materialType == MaterialType.Wood && tool.EquippedTool == ToolType.Axe)
                          || ((_materialType == MaterialType.Liana || _materialType == MaterialType.Fiber) && tool.EquippedTool == ToolType.Machete);
@@ -68,10 +69,7 @@ namespace FusionDemo
                 if (hasBonus) amount *= 2;
             }
 
-            if (playerObj != null && playerObj.TryGetBehaviour<PlayerInventory>(out var inventory))
-            {
-                inventory.AddMaterial(_materialType, amount);
-            }
+            inventory.AddMaterial(_materialType, amount);
 
             _hitsRemaining--;
             _lastHitBonus = hasBonus;

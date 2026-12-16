@@ -49,13 +49,14 @@ namespace FusionDemo
 
         public void Interact(NetworkRunner runner, PlayerRef playerInteracting)
         {
-            if (CurrentStageIndex >= _stages.Length) return;
+            if (!Object.HasStateAuthority || CurrentStageIndex >= _stages.Length) return;
 
             var playerObj = runner.GetPlayerObject(playerInteracting);
-            if (!playerObj.TryGetBehaviour<PlayerInventory>(out var inventory)) return;
+            if (playerObj == null || !playerObj.TryGetBehaviour<PlayerInventory>(out var inventory)) return;
 
             var stage = _stages[CurrentStageIndex];
             bool contributed = false;
+            bool hasHammer = playerObj.TryGetBehaviour<PlayerTool>(out var tool) && tool.EquippedTool == ToolType.Hammer;
 
             foreach (var req in stage.Requirements)
             {
@@ -64,16 +65,14 @@ namespace FusionDemo
                 if (stillNeeded <= 0) continue;
 
                 int available = inventory.GetAmount(req.Type);
-                int take = Mathf.Min(available, stillNeeded);
-
-                if (playerObj.TryGetBehaviour<PlayerTool>(out var tool) && tool.EquippedTool == ToolType.Hammer)
-                {
-                    take = Mathf.Min(take * 2, available);
-                }
+                int neededMaterials = hasHammer ? stillNeeded / 2 + stillNeeded % 2 : stillNeeded;
+                int take = Mathf.Min(available, neededMaterials);
 
                 if (take > 0 && inventory.RemoveMaterial(req.Type, take))
                 {
-                    SetProgress(req.Type, current + take);
+                    // El último material puede completar una necesidad impar sin excederla.
+                    int progress = hasHammer ? take + Mathf.Min(take, stillNeeded - take) : take;
+                    SetProgress(req.Type, current + progress);
                     contributed = true;
                 }
             }
